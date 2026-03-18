@@ -1,5 +1,5 @@
 # パスワード生成アプリ
-https://github.com/39391nose/js-password-generator.git
+https://39391nose.github.io/js-password-generator/
 
 ランダムなパスワードを生成するシンプルなWebアプリです。
 ボタンを押すだけで安全なパスワードを作成できます。
